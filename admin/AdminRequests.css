@@ -1,0 +1,116 @@
+@import "../../shared/admin.css";
+
+.admin-request-list-card {
+  max-width: 1000px;
+}
+
+.admin-request-list-card .admin-header {
+  align-items: flex-start;
+}
+
+.admin-request-list-card .admin-header h1 {
+  margin-bottom: 5px;
+}
+
+.admin-request-list-card .admin-actions {
+  align-items: center;
+}
+
+.admin-request-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.admin-request-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px;
+  border: 1px solid var(--admin-border);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.admin-request-person h2 {
+  margin: 0 0 8px;
+}
+
+.admin-request-person p,
+.admin-request-review p {
+  margin: 5px 0;
+  color: var(--admin-muted);
+  font-size: 0.88rem;
+}
+
+.admin-request-review {
+  display: grid;
+  justify-items: end;
+  align-content: start;
+  gap: 8px;
+  text-align: right;
+}
+
+.admin-request-status {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #f0f2ed;
+  color: #536254;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.admin-request-status.pending {
+  background: #fff2d6;
+  color: #795b15;
+}
+
+.admin-request-status.accepted {
+  background: #e8f4e4;
+  color: #285d3b;
+}
+
+.admin-request-status.declined {
+  background: #fff0ec;
+  color: #963d2f;
+}
+
+.admin-request-review small {
+  color: var(--admin-muted);
+}
+
+.admin-request-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.admin-request-actions .admin-btn.danger-outline {
+  border: 1px solid #eccbc3;
+  background: #fff;
+  color: #984b3c;
+}
+
+.admin-request-actions .admin-btn.danger-outline:hover:not(:disabled) {
+  background: #fff3f0;
+}
+
+@media (max-width: 650px) {
+  .admin-request-item {
+    flex-direction: column;
+  }
+
+  .admin-request-review {
+    justify-items: start;
+    text-align: left;
+  }
+
+  .admin-request-actions {
+    justify-content: flex-start;
+  }
+
+  .admin-request-list-card .admin-header {
+    flex-direction: column;
+  }
+}

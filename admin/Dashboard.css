@@ -1,0 +1,6 @@
+@import "../../shared/admin.css";
+
+.dashboard-poll-controls.final {
+  border-color: #ead9aa;
+  background: #fffaf0;
+}

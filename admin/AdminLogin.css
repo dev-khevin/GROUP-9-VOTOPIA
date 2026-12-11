@@ -1,0 +1,12 @@
+@import "../../shared/auth.css";
+
+.auth-page.admin-login-page {
+  background:
+    linear-gradient(rgba(15, 44, 35, 0.08), rgba(15, 44, 35, 0.08)),
+    url("/minecraft-garcia-campus.png") center / cover no-repeat;
+}
+
+.auth-page.admin-login-page::before,
+.auth-page.admin-login-page::after {
+  display: none;
+}
